@@ -1,0 +1,23 @@
+# 默认忽略所有内容
+*
+
+# 保留规则文件
+!.gitignore
+
+# 保留说明文件
+!README_CN
+!requirements
+!requirements.txt
+!README_CN.md
+
+# 保留 src 文件夹及其全部内容
+!src/
+!src/**
+
+# 保留 data 文件夹及其全部内容
+!data/
+!data/**
+
+# 保留 outputs 文件夹及其全部内容
+!outputs/
+!outputs/**
